@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STEEZ | Cinematic Photography &amp; Visual Storytelling</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-container": "#5b430e",
+                        "primary": "#ffb4a5",
+                        "error": "#ffb4ab",
+                        "inverse-primary": "#b82003",
+                        "tertiary-container": "#929090",
+                        "on-primary-container": "#580900",
+                        "inverse-on-surface": "#31312b",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "outline": "#ab8982",
+                        "on-secondary-container": "#d2b172",
+                        "on-surface": "#e5e2da",
+                        "on-tertiary": "#313030",
+                        "on-primary-fixed": "#3e0400",
+                        "outline-variant": "#5b403b",
+                        "primary-fixed-dim": "#ffb4a5",
+                        "on-secondary": "#412d00",
+                        "tertiary": "#c8c6c5",
+                        "secondary": "#e5c281",
+                        "on-error": "#690005",
+                        "on-secondary-fixed": "#261900",
+                        "inverse-surface": "#e5e2da",
+                        "surface-container-low": "#1c1c17",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "surface-dim": "#13140f",
+                        "primary-fixed": "#ffdad3",
+                        "secondary-fixed": "#ffdea4",
+                        "surface-tint": "#ffb4a5",
+                        "surface-variant": "#353530",
+                        "primary-container": "#ff5636",
+                        "on-surface-variant": "#e4beb6",
+                        "on-tertiary-container": "#2a2a2a",
+                        "on-primary": "#650b00",
+                        "surface-container-high": "#2a2a25",
+                        "surface-container-highest": "#353530",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "on-primary-fixed-variant": "#8e1400",
+                        "on-secondary-fixed-variant": "#5b430e",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface": "#13140f",
+                        "surface-container-lowest": "#0e0e0a",
+                        "on-background": "#e5e2da",
+                        "secondary-fixed-dim": "#e5c281",
+                        "surface-bright": "#3a3934",
+                        "surface-container": "#20201b",
+                        "background": "#13140f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "160px",
+                        "container-max": "1440px",
+                        "gutter": "24px",
+                        "margin-edge": "48px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "display-xl": ["Epilogue"],
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "label-caps": ["Manrope"],
+                        "headline-md": ["Epilogue"],
+                        "headline-lg": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "display-xl": ["clamp(64px, 10vw, 120px)", { "lineHeight": "0.9", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { background-color: #050505; color: #e5e2da; }
+        .grid-bg { background-image: linear-gradient(#111 1px, transparent 1px), linear-gradient(90deg, #111 1px, transparent 1px); background-size: 40px 40px; }
+        .cutout-border { border: 3px solid #ff5636; }
+        .gold-accent { border: 1px solid #e5c281; color: #e5c281; }
+        .orange-accent { background-color: #ff5636; color: #000; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="font-body-md overflow-x-hidden">
+<!-- Section 1: Sticky Header -->
+<header class="flex justify-between items-center w-full px-6 py-4 z-50 bg-zinc-950/80 backdrop-blur-md docked full-width top-0 sticky border-b border-zinc-800">
+<div class="flex items-center gap-4">
+<span class="text-2xl font-black tracking-tighter text-orange-600 font-['Epilogue'] uppercase">STEEZ</span>
+<span class="hidden md:block text-zinc-500 font-label-caps text-xs">@_steez.yy_</span>
+</div>
+<nav class="hidden lg:flex items-center gap-8 font-['Epilogue'] tracking-tighter uppercase font-black text-xs">
+<a class="text-orange-600 border-b-2 border-orange-600 pb-1" href="#">Work</a>
+<a class="text-zinc-400 hover:text-white transition-colors" href="#">CV</a>
+<a class="text-zinc-400 hover:text-white transition-colors" href="#">Reels</a>
+<a class="text-zinc-400 hover:text-white transition-colors" href="#">Contact</a>
+</nav>
+<button class="bg-orange-600 text-black px-6 py-2 font-black uppercase text-xs tracking-widest hover:bg-orange-500 transition-all">Book Now</button>
+</header>
+<!-- Section 2: Cinematic Hero -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden grid-bg px-margin-edge">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-[#050505] pointer-events-none"></div>
+<div class="relative z-10 text-center container-max">
+<div class="mb-8 inline-block px-4 py-1 gold-accent font-label-caps uppercase text-xs">Available for Hire</div>
+<h1 class="font-display-xl text-display-xl uppercase text-on-background max-w-5xl mx-auto mb-12">
+                Cinematic <span class="text-primary-container">Photography</span> &amp; Visual Storytelling
+            </h1>
+<div class="flex flex-wrap justify-center gap-6 mt-12">
+<div class="relative w-48 h-64 md:w-64 md:h-80 transform -rotate-6 transition-transform hover:rotate-0 duration-300">
+<img class="w-full h-full object-cover cutout-border shadow-2xl" data-alt="A moody, high-contrast portrait of a musician in a smoke-filled studio, illuminated by a single warm orange rim light. The aesthetic is gritty and cinematic, with a deep black background and a subtle film grain texture. The subject's expression is intense and focused, reflecting a professional commercial fashion style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs5GJmiWbK8pc6iPfssb6s7_t9CLhL_NyMS6MTvWqtSphdGnWlJk60SAI83wweZCSTYxWqEsGgLE2bB8eD-oJhn4HD-MOSijZ_Sd9myoN0IrflVXkPn1VpisqDHcSRZnVVlhlDoKK7azxVhESFFgc7jHWXfa1CmROrv8RKHsCbEC0dNIS-0UWEmZV0jjTtQmn7XuEooNu08dDggS8S7Q6pKM-TCpvphFoiYpTJBbU5ELQyTpSRXU7HLzqlbgRESk6qrZFGjNo7zelB"/>
+</div>
+<div class="relative w-48 h-64 md:w-64 md:h-80 transform rotate-3 transition-transform hover:rotate-0 duration-300 z-20 mt-12">
+<img class="w-full h-full object-cover cutout-border shadow-2xl" data-alt="An atmospheric night shot of a neon-lit city street in Tokyo, captured with a shallow depth of field. Raindrops on the pavement reflect the vibrant red and orange glow of the signs. The composition feels like a still from a high-budget cyberpunk film, emphasizing texture and high-end editorial precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIXmhDmrm3FZJGtedgk0H2QANzAQiFdas8avbwCaHyxYtvCaV-3nbJGpCxuoahg4N9T1MwgvMGXcZY7MgaCJP_0ht9WBSRcrXz_H8x35LsGnje-yfhiede9Qsx4LAT0D6I1OSam_MkRjEpseHrmDG5pb7jEqWzTDo625FDgpUG84prBwJ4qG3XYkwM2Cqc2preKCkmKWA5L42e4RdQI2VFI6gMYBIOV4lXNt8NN12Q_j-RNfFTQpNoUwOTEdjmzLya_FJ80z2071aB"/>
+</div>
+<div class="hidden lg:block relative w-64 h-80 transform -rotate-3 transition-transform hover:rotate-0 duration-300 mt-2">
+<img class="w-full h-full object-cover cutout-border shadow-2xl" data-alt="A dramatic low-angle fashion shot of a model wearing tech-wear in an industrial warehouse. The lighting is harsh and directional, creating deep shadows and sharp highlights on the metallic surfaces. The color palette is dominated by charcoal grays and punctuated by bright orange technical details, consistent with the STEEZ brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHCBqH5IsRJ21yFm2Hvo2-A9dhfY5lUSDv8I62bQPUzbBuqKEKS9_WZK5T49730Vraa9Am8u97PJAB3EDzyQ0IDJUmG_kVRmB4hdSN6mmffssC6pj_3kG2r6veu8TXRxf3QZ7GigXGP2ulbNwY5VMh-FNqDmIqR6zp81BhPV124yVbLabkTPp8vX-HJbub1GPJ-e4GWU6ykGjy93aHyV3TSkTqnL2NtwQ2ehbWjyIEzRB9lCNfFZeavmfqTd1aAsNcVCGA7JXc42y-"/>
+</div>
+</div>
+<div class="absolute top-20 right-10 flex flex-col items-center gap-4 text-primary-container opacity-40 hidden md:flex">
+<span class="material-symbols-outlined text-4xl" data-icon="photo_camera">photo_camera</span>
+<span class="font-label-caps text-[10px] [writing-mode:vertical-lr]">ISO 400 1/125s F2.8</span>
+</div>
+</div>
+</section>
+<!-- Section 3: About / Creative CV -->
+<section class="py-section-gap px-6 md:px-margin-edge bg-surface">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-24 items-center">
+<div class="relative order-2 md:order-1">
+<div class="absolute -top-10 -left-10 w-full h-full border-2 border-zinc-800 -z-10"></div>
+<img class="w-full grayscale cutout-border" data-alt="A professional close-up black and white portrait of a male photographer holding a vintage Leica camera. The image has a high-contrast, editorial feel with soft key lighting highlighting the subject's face against a dark, textured studio wall. The mood is serious and professional, emphasizing a commitment to the craft of visual storytelling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcIisYJPrpbiTAmUv10_ejHlInVAyoyqaSLAxkM8zu47gXIMa1Z2qBPV9UurN7AlbATsV6d_WDCM7Lx5dGYV9s_Krh_K4HTPk7vTnMpB73tORXb1DSjsKz8UTBzimbG8bbJ5ZaNWs8j1oiIjxr0WxsDQEytXusxW-yg_Csn_MnITHXuK4zjuLdn_2F8YwNXxw4dnEd6EioPZrK8_oasH2_jguT_CMcVcd3txJ5JwOmPq25z-cCpB1nguRg_lyubAlFDkVo0IXm4Db5"/>
+<div class="absolute -bottom-6 -right-6 bg-secondary px-6 py-6 font-display-xl text-4xl text-on-secondary-fixed">STEEZ</div>
+</div>
+<div class="order-1 md:order-2">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-8">Raw, Professional, <span class="text-primary-container">Bold.</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">
+                    I am a visual architect specializing in high-end cinematography and editorial stills. My work lives at the intersection of fashion, music, and commercial film, focused on delivering that effortless "steez" for premium brands.
+                </p>
+<div class="grid grid-cols-2 gap-8 mb-12">
+<div>
+<h4 class="font-label-caps text-secondary mb-4 uppercase">Focus Areas</h4>
+<ul class="font-headline-md text-xl flex flex-col gap-2">
+<li>Photography</li>
+<li>Cinematography</li>
+<li>Motion Graphics</li>
+<li>Social Strategy</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-secondary mb-4 uppercase">Arsenal</h4>
+<div class="flex flex-wrap gap-3">
+<span class="px-3 py-1 border border-zinc-800 text-xs font-label-caps">Premiere Pro</span>
+<span class="px-3 py-1 border border-zinc-800 text-xs font-label-caps">Lightroom</span>
+<span class="px-3 py-1 border border-zinc-800 text-xs font-label-caps">DaVinci Resolve</span>
+<span class="px-3 py-1 border border-zinc-800 text-xs font-label-caps">After Effects</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Selected Work -->
+<section class="py-section-gap px-6 grid-bg">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16 container-max mx-auto">
+<h2 class="font-display-xl text-7xl uppercase">Selected<br/>Archives</h2>
+<div class="flex flex-wrap gap-4 font-label-caps text-xs">
+<button class="px-4 py-2 bg-primary-container text-on-primary-container">All</button>
+<button class="px-4 py-2 border border-zinc-800 hover:border-primary-container">Portraits</button>
+<button class="px-4 py-2 border border-zinc-800 hover:border-primary-container">Brands</button>
+<button class="px-4 py-2 border border-zinc-800 hover:border-primary-container">Lifestyle</button>
+<button class="px-4 py-2 border border-zinc-800 hover:border-primary-container">Fashion</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 container-max mx-auto">
+<div class="group relative overflow-hidden bg-surface-container-low">
+<img class="w-full aspect-[4/5] object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A high-fashion portrait of a model against a vibrant orange backdrop, lit with crisp commercial studio lights. The model's skin has a natural glow, and the clothing is a mix of high-end silk and industrial materials. The composition is clean and minimalist, showcasing an editorial style typical of luxury brand campaigns." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWLYUKbG3R0m6Gtw3SE4C_CfREz6tg-Am63KZzyg09gk5Eum0t7U2odijLOKslEtU5K3n5URCpSMFFukG4IchrEmclnxZV8d4IUC4M6eZLWhpF5eilBGlETEBcFcEXQ5wO-nGlKA7yy8YjoQ5Qs_dt1vDOsZtcd6EVdaQ9QXw_oXIHtviXkv0tSUmKNLvfnEi35pYnSSKn3IfTTKXli6Xnzqb5ON6poxe-490ohz5WX4DOUcqmmKx5LbtNa4ssWq8loFmBk5ENggEi"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-8 flex flex-col justify-end border-4 border-transparent group-hover:border-primary-container">
+<span class="text-secondary font-label-caps text-[10px]">2024 / FASHION</span>
+<h3 class="font-headline-md text-2xl uppercase mt-2">Vogue Editorial</h3>
+</div>
+</div>
+<div class="group relative overflow-hidden bg-surface-container-low lg:mt-12">
+<img class="w-full aspect-[4/5] object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A cinematic wide shot of a classic sports car driving through a misty mountain pass at dusk. The headlights cut through the fog, creating a dramatic atmosphere. The color grade is cool with deep blues and teals, contrasting with the warm red of the car's taillights. This shot emphasizes high-end production value and atmospheric visual storytelling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJcHPCqFbZMFi0z6tM3mH7V6YNtcL40SVkAVgcfYjZob2BdNXt2xhDZC0hndaZFHVe3GOQvkhRY_gOyza5FMN4ETsTy7DWbTl57kuC7BaaDiEjG1y3FPCaim9PMt4nWCGsCSxo16GNgT0FtaXYTUuUc3Q_mhJ-Fu0iYiV0n2b0UioAnMFXxtLVlMszRnexB3mCQO7Fk3mT8AhVWWlpH9OqhHVCPcyQqiz3OpIVb36_48LNEFleyZAZWPpKkwQp5aZlx3HrbQ0j5gCd"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-8 flex flex-col justify-end border-4 border-transparent group-hover:border-primary-container">
+<span class="text-secondary font-label-caps text-[10px]">2023 / LIFESTYLE</span>
+<h3 class="font-headline-md text-2xl uppercase mt-2">The Night Drive</h3>
+</div>
+</div>
+<div class="group relative overflow-hidden bg-surface-container-low">
+<img class="w-full aspect-[4/5] object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A dynamic stage shot of a famous DJ performing at a massive music festival. The image captures explosive pyrotechnics in the background and a sea of glowing crowd lights. The focal point is sharp on the performer, while the environment is a blur of motion and color, using a vibrant orange and black palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCORdolVHv57NzYS4zE1b1IlWveThltr1j_pLtMpRWlc3gYHBXoe2pGayOevPmds9zRyI3diCLC9sSqwJjYYtqp-cOvNlqcOtMyJPzgwQP6-h5yR606fJm0yiZqRPY5p6F-EI8-KKvOIWn_AaWMRTYqTyEDDiIynpyyUTjLX5gbGFcLgox3SG1ZWiYIWYnYEK6waYv2D7yNlQObhakIVbD6oZO1605X6Z7X_DpF5Whco8uIc9_eSRKGRWNuGOevHi87K4UE-I6ZD9uW"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-8 flex flex-col justify-end border-4 border-transparent group-hover:border-primary-container">
+<span class="text-secondary font-label-caps text-[10px]">2024 / EVENT</span>
+<h3 class="font-headline-md text-2xl uppercase mt-2">Festival Afterhours</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Case Studies (Single Spotlight) -->
+<section class="py-section-gap px-6 bg-surface-container-lowest">
+<div class="container-max mx-auto">
+<h4 class="font-label-caps text-primary-container uppercase mb-4">Deep Dive</h4>
+<div class="grid lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7">
+<img class="w-full grayscale cutout-border" data-alt="A series of five high-resolution photographs showcasing a streetwear brand's lookbook. The images feature models in urban settings like rooftops and subway stations. The lighting is moody and artificial, creating a professional cinematic feel. Each photo is framed with a 3px orange-red border, consistent with the STEEZ editorial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY3MkA8o4qf4PjLb97SVRVsu5A89elk2_EhvtkuAgg0zGXJ2SesPLrKQ3znxJYAFS8Kw8Cf2Htwq0dslNr6Oj6xCFA6VVu7ianmjZqxAbHl2keexg2jXLRGctNHTIBbzL3EKEtX0oI8qk1PlTz85B9-Vs1jvAQG8AFI1xzfwN_Jbf2A4lEVSRrz6p1spv9xz1-WMwl6z-zAWA9rn9B4Fn0Gk0jicPRVRb8X8JbJVkjSi3pAVgTObFupWW4ZfIYsMFkNEMTJaZr52nd"/>
+</div>
+<div class="lg:col-span-5">
+<span class="font-label-caps text-secondary text-xs">Featured Project 01/05</span>
+<h2 class="font-headline-lg text-5xl uppercase mt-4 mb-8">Urban Portrait Series: Neo-Tokyo</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                        A visual exploration of late-night urban solitude. This series was commissioned by 'Sector 9' to define their winter streetwear identity. We used anamorphic lenses to capture the cinematic distortion of city lights.
+                    </p>
+<div class="flex gap-8 border-t border-zinc-800 pt-8">
+<div>
+<p class="font-label-caps text-xs text-zinc-500">Client</p>
+<p class="font-headline-md text-lg">Sector 9 Brands</p>
+</div>
+<div>
+<p class="font-label-caps text-xs text-zinc-500">Deliverables</p>
+<p class="font-headline-md text-lg">Photo + Video Hero</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Video / Reels -->
+<section class="py-section-gap px-6 grid-bg">
+<div class="container-max mx-auto">
+<h2 class="font-display-xl text-6xl uppercase mb-16 text-right">Motion <span class="text-secondary">Reels</span></h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- Vertical Reel Cards -->
+<div class="aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A vertical video still of a fast-paced car chase sequence shot on a gimbal. The motion blur is pronounced, giving a sense of high speed. The lighting is low-key, with only the neon lights of a tunnel illuminating the vehicle. The overall look is dark, gritty, and cinematic, perfectly aligned with the STEEZ video style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbLZfZmodiHvQNbYeWPH4I2_V5gp3O93mXky4AOO2LcYqHmGtNhNQtWE4rzRVI1QD-PeeYlaCjAWYo0whk9w9tybnSkhjtkjW6ABV7S9KImGZYrL8hyQEu-EV6W5bw25NJPrppqBQi8UTU2Lzy1yR9z1_48kohlwwmO96rh7wB7pavJBrE0xK_8kXaOyJqvTRkhaWXPg0IQpb8t_Mw2khZfxMgIq5Cet0MgaAQX0qVIeqMI8dl9WMf8Y-Oa_UA3BQtrNpbQoKu1EI2"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40">
+<span class="material-symbols-outlined text-5xl text-white">play_circle</span>
+</div>
+</div>
+<div class="aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 relative group overflow-hidden mt-8">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A vertical video thumbnail of a luxury sedan driving through a desert landscape at sunset. The warm golden hour light creates long shadows and a rich, cinematic color palette. The composition is dynamic and commercial, highlighting the car's sleek lines against the vast, open environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAChd3weLt6atOpq5ok_Ybwfzi5B5gNa4hk-_Ab79mFTJSxRxOnwwyccM9d1n5glonb1yFgmRQn35cOUUXBsb_NMtztrnGmAwiBwOFsAvZQRIAHAZ4Ef-f8S6KwUAQzr1GCOGusjuGcLZe6_s-tZ2j6P-Oyj5s37Szo005o6hcFB6vEY1w8vmxbV6IEzsq3TBoBtLB2cuzhfL-BW07YVZOE5M-hBGtNkB46w-7-tYJnawdvL7ITP86ENTZfBGV-v88jfeEePBu4aNxi"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40">
+<span class="material-symbols-outlined text-5xl text-white">play_circle</span>
+</div>
+</div>
+<div class="aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A high-contrast vertical shot of a fashion model walking down a rainy city street. The scene is lit by flash, creating sharp reflections on the wet pavement. The overall aesthetic is dark and dramatic, with a focus on editorial fashion storytelling and technical photographic precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXkGdgxZMkGnERIpu_FG_g2Z8TzsTUsyCIA0zB8qiFzHKPgAWeMAkXf_XuuCTJQ5xcf-Lnl7OaQ6R0LgvdNdFuNnzDxn5l1lwwGsFRDTaPIKnqTiYQ357U0BzhyxbuHRZ_CcknlnODhAf6YYIAUZSz3jLdcSkf55_GPHtyShyeZaObRyYf8-udgnqd16i8uixssfRITvBLpSMF8ogeYX03y1UfAaoT_-GCUSMM5sUIv1NmYfMkMV-XqlKV6_ldTsWEOJTlPIARmwuO"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40">
+<span class="material-symbols-outlined text-5xl text-white">play_circle</span>
+</div>
+</div>
+<div class="aspect-[9/16] bg-zinc-900 border-2 border-zinc-800 relative group overflow-hidden mt-8">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A cinematic vertical frame of an athlete training in a dark, atmospheric gym. Dust motes are visible in the single beam of light hitting the subject. The mood is intense and professional, showcasing high-end commercial videography with a focus on human effort and dramatic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdEMRAQwGqvK04TK_JgNf3eEfOdqoIztXKJhhY_ZGXpAeBem6KhgqgQbbbhb3-8qDqaqb4_BKBM5FVRRNYw-3MwVrE7zLDTjlKQZAXRXsYdVLkm4AWIDqTOtD7COz2ABONo5FTL3oRQww8MiGsXpmuneM1E1vpRxX_GOQGqFP6AACe_jCSezNOiS9bn_CJj0XNWfBSOsMyOsqgUK3oE4hURv3WSwvDWIsqhKfXPr0eZqzlroKEZ0ByuuhEDb5wZLr7p0OMMROw2F-J"/>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40">
+<span class="material-symbols-outlined text-5xl text-white">play_circle</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 7: Services -->
+<section class="py-section-gap px-6 bg-surface">
+<div class="container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-16">Services</h2>
+<div class="grid md:grid-cols-3 gap-0 border-t border-l border-zinc-800">
+<div class="p-12 border-r border-b border-zinc-800 hover:bg-zinc-900 transition-colors group">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6" data-icon="portrait">portrait</span>
+<h3 class="font-headline-md text-2xl uppercase mb-4">Portrait</h3>
+<p class="text-zinc-500 text-sm mb-6">Editorial and commercial character studies designed for press and branding.</p>
+<span class="text-secondary font-label-caps text-xs group-hover:translate-x-2 transition-transform inline-block">Learn More →</span>
+</div>
+<div class="p-12 border-r border-b border-zinc-800 hover:bg-zinc-900 transition-colors group">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6" data-icon="video_camera_back">video_camera_back</span>
+<h3 class="font-headline-md text-2xl uppercase mb-4">Cinematography</h3>
+<p class="text-zinc-500 text-sm mb-6">Full-scale commercial production, from music videos to brand films.</p>
+<span class="text-secondary font-label-caps text-xs group-hover:translate-x-2 transition-transform inline-block">Learn More →</span>
+</div>
+<div class="p-12 border-r border-b border-zinc-800 hover:bg-zinc-900 transition-colors group">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-6" data-icon="campaign">campaign</span>
+<h3 class="font-headline-md text-2xl uppercase mb-4">Brand Content</h3>
+<p class="text-zinc-500 text-sm mb-6">High-impact visual assets for social campaigns and digital presence.</p>
+<span class="text-secondary font-label-caps text-xs group-hover:translate-x-2 transition-transform inline-block">Learn More →</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 8: Brands -->
+<section class="py-24 px-6 border-y border-zinc-900">
+<div class="container-max mx-auto text-center">
+<p class="font-label-caps text-zinc-600 mb-12 uppercase">Trusted By Global Creative Agencies</p>
+<div class="flex flex-wrap justify-center items-center gap-16 opacity-30 grayscale contrast-125">
+<span class="font-display-xl text-3xl">SONY</span>
+<span class="font-display-xl text-3xl">NIKE</span>
+<span class="font-display-xl text-3xl">PUMA</span>
+<span class="font-display-xl text-3xl">VOGUE</span>
+<span class="font-display-xl text-3xl">RED BULL</span>
+</div>
+</div>
+</section>
+<!-- Section 9: Instagram Feed -->
+<section class="py-section-gap px-6">
+<div class="container-max mx-auto">
+<div class="flex justify-between items-center mb-12">
+<h2 class="font-headline-md text-2xl uppercase">Latest Visual Stories</h2>
+<a class="font-label-caps text-secondary" href="#">Follow @_steez.yy_</a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-2">
+<div class="aspect-square bg-zinc-900"><img class="w-full h-full object-cover" data-alt="A grainy, low-light shot of a city street reflected in a wet window, with vibrant red neon lights blurring in the background. The mood is noir and cinematic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0QyewyB8_sXTYGSNrZfzIsfxchunUHWDyP2TZnbsGsBahUTvop48xXnGugzh_8kX052Za2rHuD0eVxHlsdxdljfthaSd51UgDeEP2IeZrlVeEU-t-c_QUEyEyaY99olbK30NdN06_cf84pUh30QTxY0LjTCXj9sPiadZ8vSU7W_ZL_7BpLnJwhNNquE-9Ogt_QxqxisuXoT-b_kszGF2J7-LP6U8OPlUcceStMz7y52bBNKyxxOCOOFwQbyaCGqKK-k2MUPMAF9Mp"/></div>
+<div class="aspect-square bg-zinc-900"><img class="w-full h-full object-cover" data-alt="A close-up of a high-end camera lens with light reflecting off the glass elements. The image is sharp and technical, emphasizing the gear used by a professional photographer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAImZCj_QN1Ka9jHpnSNfUyMva-_TqtJO0zKzDCdERFtGUGfMoZ0Ud3mXI1o7LQnosDwp8-KCFUjGythL8cn7JHI6l5nhZfdbr5Y4h6DOL5cfSVJ_aAGaWe1MUdUD3y_ZSAjwiRUr2eODis5kQU0X1BVZgD_HuK6dW13tBN9qG26p7syGjgnbf-vS-BdFKXWXGiczNHcidgrZmfV2jMmKG1HDlaEYI4tT7NArRsomapC9om2yd9by2ocegXSrL29Tr0PbrlyKgay7tF"/></div>
+<div class="aspect-square bg-zinc-900"><img class="w-full h-full object-cover" data-alt="A minimalist architectural shot of a brutalist building against a deep blue dusk sky. The lines are sharp and aggressive, reflecting an editorial design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx7fZEochOytFm-3UOu88CUHLBBIglAxRXg9LzAW8NIuUnj63zIk33-w7TdFRlnj_b1VVTQVhU8jEVUZO7AutZZWjNasjkmf0vlljyCK-XfzKC0ERTmOqP5SDU70tibnEsQF_JsWaAAf1QY2Chx-fGAvZSF9lbHCNUsLqCcYXdbDhgtJg8029vXPo3-7ub42jzE_QZrLSpFDlO-fg5zTy1hC9bG4z5YVqGb-f9Ss8R8m4JDEgBdlny9tVh-ofaKevUEUCoptaPAkm2"/></div>
+<div class="aspect-square bg-zinc-900"><img class="w-full h-full object-cover" data-alt="A high-contrast black and white shot of a model's silhouette against a brightly lit window. The composition is graphic and bold, consistent with high-end fashion photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_1YcGbqgxTZMKaDANgqmxcYJ7BMJI3WjuS5X-ronFVp8gLZYIs7kB1Ub6uHHfb3anFGHTmI3RkuMySsl8o67UPc1qprxxdcMInLf0crUu-H1YWfNppGpsUNqaZ5D4fN9MggIg4D73yivkqoNcdCsvHV13UPGpBCowmBASJEK8bE2m26ATWzFZRuENptnDhMqtAzYzaxbiAydH_5PUcWQfhTVJAdAFm0yucG4a-vaEEfC9Ddim3HqFk3O_W8l2ksT9WUnIxFMPAQqr"/></div>
+<div class="aspect-square bg-zinc-900"><img class="w-full h-full object-cover" data-alt="A wide landscape shot of a coastal road at dawn, with a vintage car parked on the shoulder. The colors are muted and professional, with a focus on cinematic atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIL1EBiNsXyuJAZpxG_mSLaVht9YO3Jh-JYQVWrH4ShiDoYwJvuaO4ma6F54ksu_L_--kLyATx20Qi_synUJGHFlcWCnuwaRUFpF0J-0hJWCSx_NwSi2afyF4jlSEuim7lVnSZO-sqCIMyiP1EbQFAyma1N9nqh88DYpUGT6C4t4vgKblQdUaA3Rz_G1i_PYMAROca0k0b3Pfe04pv7S1-QV4pW1mozpQ8VAidnZBhPplgajZ1TP5pTfRYMO4jwJpphs1GS1X3Tf6z"/></div>
+<div class="aspect-square bg-zinc-900"><img class="w-full h-full object-cover" data-alt="A macro shot of burning embers in a fireplace, with sharp orange sparks flying into the air. The lighting is intense and dramatic, showcasing technical detail and rich color." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnKY7sRpGnTe5GxUXJJw2Nl9z-E5MArm4E7gAC4XfKOqXEZCWJxkOtDAYlJAkLSuua7g1YTy3agQOXbT4uzm_YoepsaLL0hHFbJVu4x_SlklKFzaF8uOUNuOV3fAswbCz2idL5VhWbFWdnqyX-oeLIjeA2UOunKuCoe3EPVORebBkhWH5I3HVFU2z_kkd8u1br_wOX1FN-8-63CU0zgbYNNVfR6JvLJPxoiBxJBDZEGqySp_9xqY6jYIpIig8Sme7nOmO1ns9UBV_A"/></div>
+</div>
+</div>
+</section>
+<!-- Section 10: Testimonials -->
+<section class="py-section-gap px-6 bg-surface-container">
+<div class="container-max mx-auto">
+<h2 class="font-headline-lg text-4xl uppercase mb-16 text-center">Voices of Impact</h2>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+<div class="p-8 border border-zinc-800 bg-surface">
+<p class="font-body-md text-zinc-400 italic mb-8">"STEEZ didn't just take photos; he captured the soul of our brand. The cinematic quality of his work is unmatched in the industry today."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A small profile image of a creative director, styled in a professional but approachable way. The lighting is soft and flattering, emphasizing a successful and high-end professional persona." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATVZGoledeKMjFzFF7Oui7g795UXPqVgOUdkxedsYfcNtyHei1QPT01kXO9sqYQGxcTjDRe7-bIqM1dwQztsWOvhxi0Mojynx8eRJpr7bz4UwnMgVKqe96euLB743cWcacgIz-WUX14gqGbrYb4dOGQbUd4Ywn1a0CQtOIlav-ttvfGH7wO9htFSUUsKNwgqThcBB-5iRYh_fAMyeCWhn8GANZW9FDsCZ_ZfG1zBbYxdEVzQkD8TOe_zcflHp7cayS6BhQlvRzGXaS"/>
+</div>
+<div>
+<p class="font-headline-md text-sm">Marcus Chen</p>
+<p class="font-label-caps text-[10px] text-secondary">Creative Director, Sector 9</p>
+</div>
+</div>
+</div>
+<div class="p-8 border border-zinc-800 bg-surface">
+<p class="font-body-md text-zinc-400 italic mb-8">"The raw energy he brings to a set is infectious. Our campaign went viral thanks to the visual identity he crafted for us."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up portrait of a female marketing executive with a confident expression. The lighting is warm and professional, suitable for a high-end corporate testimonial in a creative industry." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcEYg7WE-Qn6xqclg_9SnvV7fUQ6xDAdXXeFTYY8f2vSTZxyolCw2nuMUR_xuwQy1nsxdi--idrapkkBEMcjvUckNIQ5iCdK7bx2gyQ9gZbwm-U8Gk0o5FAwVlyGQosK3poNRVZwe1kG-X3qgpuOweMILgCDUQsv4vvBIEpBYtGBpJRBgZCrKVlQOKrUlfiEC63BFRsYQKb3ezBdbxuSqVQ2sZ5BVPuutBbwzlNR9WZxnDfg-TTnVNf_wf8Ze8Oh0Hjyq7prxCskhi"/>
+</div>
+<div>
+<p class="font-headline-md text-sm">Elena Rodriguez</p>
+<p class="font-label-caps text-[10px] text-secondary">Marketing Head, Volt Music</p>
+</div>
+</div>
+</div>
+<div class="p-8 border border-zinc-800 bg-surface">
+<p class="font-body-md text-zinc-400 italic mb-8">"Absolute professional. The turn-around time and the sheer precision of every frame was beyond what we expected."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A portrait of a male CEO in a minimalist studio setting. The image uses high-key lighting to create a bright and clean look, consistent with premium corporate branding and professional standards." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuNdez4ks3AQL9mryfeL7cVeVPYg6_aXk_eT_ior7pYJDYJ11DiCaPf4hz3gWwf2GjGmwP10zOuZEMzB8JK865jOFjyAfM816LKbWUYUCZUnDvnr1XrNRqFQ8P_-3lJUMEe9xz-EUmy49BozqVbLLdW3y6u4OI-Y-qyS-5hiiR4keypKIRqF7VcfA9rvxWjleX9GTfD9O4P7hZneMcXr8FmXSceBl2qxiXS6Oux51P18uIH7UyNh4RERQ2NQliV2ZGBdIdEBQ9hxrz"/>
+</div>
+<div>
+<p class="font-headline-md text-sm">Julian Blake</p>
+<p class="font-label-caps text-[10px] text-secondary">CEO, Archo Studios</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 11: Contact / Booking -->
+<section class="py-section-gap px-6 grid-bg overflow-hidden">
+<div class="container-max mx-auto">
+<div class="max-w-4xl">
+<h2 class="font-display-xl text-7xl uppercase mb-8">Let’s Create Something <span class="text-primary-container">Unforgettable.</span></h2>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16 mt-16">
+<div class="relative">
+<label class="font-label-caps text-secondary mb-2 block">Name</label>
+<input class="w-full bg-transparent border-0 border-b border-zinc-800 focus:border-primary-container focus:ring-0 text-2xl font-headline-md p-0 pb-4 placeholder:text-zinc-800" placeholder="Your Name" type="text"/>
+</div>
+<div class="relative">
+<label class="font-label-caps text-secondary mb-2 block">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b border-zinc-800 focus:border-primary-container focus:ring-0 text-2xl font-headline-md p-0 pb-4 placeholder:text-zinc-800" placeholder="hello@domain.com" type="email"/>
+</div>
+<div class="relative">
+<label class="font-label-caps text-secondary mb-2 block">Project Type</label>
+<select class="w-full bg-transparent border-0 border-b border-zinc-800 focus:border-primary-container focus:ring-0 text-2xl font-headline-md p-0 pb-4 text-zinc-400">
+<option>Commercial Shoot</option>
+<option>Music Video</option>
+<option>Editorial Portrait</option>
+<option>Other</option>
+</select>
+</div>
+<div class="relative">
+<label class="font-label-caps text-secondary mb-2 block">Budget Range</label>
+<input class="w-full bg-transparent border-0 border-b border-zinc-800 focus:border-primary-container focus:ring-0 text-2xl font-headline-md p-0 pb-4 placeholder:text-zinc-800" placeholder="$5k - $10k" type="text"/>
+</div>
+<div class="md:col-span-2 relative">
+<label class="font-label-caps text-secondary mb-2 block">The Vision</label>
+<textarea class="w-full bg-transparent border-0 border-b border-zinc-800 focus:border-primary-container focus:ring-0 text-2xl font-headline-md p-0 pb-4 placeholder:text-zinc-800" placeholder="Describe your project goals..." rows="3"></textarea>
+</div>
+<div class="md:col-span-2">
+<button class="bg-primary-container text-black px-12 py-6 font-black uppercase text-xl tracking-tighter hover:bg-orange-500 transition-all w-full md:w-auto" type="submit">Submit Inquiry</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Section 12: Footer -->
+<footer class="w-full py-12 px-6 flex flex-col md:flex-row justify-between items-center gap-8 bg-zinc-950 full-width border-t-2 border-zinc-900">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="text-3xl font-black text-orange-600 font-['Epilogue'] tracking-widest uppercase">STEEZ</span>
+<span class="text-zinc-500 text-xs font-label-caps">© 2024 STEEZ.YY — ALL RIGHTS RESERVED</span>
+</div>
+<div class="flex gap-8">
+<a class="text-zinc-600 font-['Epilogue'] text-xs tracking-widest uppercase hover:text-white transition-colors" href="#">Instagram</a>
+<a class="text-zinc-600 font-['Epilogue'] text-xs tracking-widest uppercase hover:text-white transition-colors" href="#">Vimeo</a>
+<a class="text-zinc-600 font-['Epilogue'] text-xs tracking-widest uppercase hover:text-white transition-colors" href="#">Behance</a>
+<a class="text-zinc-600 font-['Epilogue'] text-xs tracking-widest uppercase hover:text-white transition-colors" href="#">Email</a>
+</div>
+</footer>
+</body></html>
